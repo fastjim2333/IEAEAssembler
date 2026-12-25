@@ -1,0 +1,9 @@
+item.ieaeassembler.encoded_pattern.name=IE编码样板
+item.ieaeassembler.blueprint_terminal.name=IE蓝图终端
+tile.ieaeassembler.assembler_interface.name=IE样板接口
+ieae.terminal=IE 蓝图样板终端
+ieae.refresh=刷新
+ieae.encode=编码
+ieae.blank=空白样板
+ieae.encoded=编码样板
+itemGroup.ieaeassembler=IE蓝图自动化

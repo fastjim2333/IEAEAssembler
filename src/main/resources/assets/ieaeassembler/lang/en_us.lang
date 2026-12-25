@@ -1,0 +1,9 @@
+item.ieaeassembler.encoded_pattern.name=IE Encoded Pattern
+item.ieaeassembler.blueprint_terminal.name=IE Blueprint Terminal
+tile.ieaeassembler.assembler_interface.name=IE Assembler Interface
+ieae.terminal=IE Blueprint Terminal
+ieae.refresh=Refresh
+ieae.encode=Encode
+ieae.blank=Blank pattern
+ieae.encoded=Encoded pattern
+itemGroup.ieaeassembler=IE Blueprint Automation
